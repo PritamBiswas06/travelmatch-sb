@@ -115,7 +115,7 @@
 			<scope>test</scope>
 		</dependency>
 
-		<!-- 📱 Web Push (standard Web Push API + VAPID, no paid/SaaS provider).
+		<!--Web Push (standard Web Push API + VAPID, no paid/SaaS provider).
 		     Used only by WebPushService to deliver an existing Notification as
 		     a browser/OS push message. -->
 		<dependency>

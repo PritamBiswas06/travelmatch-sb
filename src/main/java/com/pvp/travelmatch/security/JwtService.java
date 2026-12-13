@@ -15,6 +15,9 @@ import java.util.Date;
 public class JwtService {
 
     @Value("${jwt.secret:thisisaverysecuresecretkeythisisaverysecuresecretkey}")
+//    private String secret;
+
+//    @Value("${jwt.secret}")
     private String secret;
 
     /*

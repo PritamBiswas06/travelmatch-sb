@@ -58,9 +58,10 @@ public class OAuth2SuccessHandler extends SimpleUrlAuthenticationSuccessHandler 
             );
 
         } catch (Exception ex) {
-            String message = ex.getMessage() == null
-                    ? "Social login failed"
-                    : ex.getMessage();
+            String message = "Google login failed. Please try again.";
+//            String message = ex.getMessage() == null
+//                    ? "Social login failed"
+//                    : ex.getMessage();
 
             response.sendRedirect(
                     frontendUrl.replaceAll("/$", "")
